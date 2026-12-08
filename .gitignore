@@ -1,0 +1,7 @@
+.ipynb_checkpoints/
+__pycache__/
+*.jpg
+*.jpeg
+*.png
+*.mp4
+*.webm
